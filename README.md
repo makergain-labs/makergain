@@ -1,3 +1,9 @@
+<p align="left">
+  <a href="https://makergain.com/en/">
+    <img src="./assets/logo.png" alt="MakerGain Logo" width="48" height="48" />
+  </a>
+</p>
+
 # MakerGain — Sourced-Only AI Indie Revenue Archive & Community
 
 > **Real revenue. Primary sources. Zero hype.**
@@ -32,6 +38,44 @@ All submissions and updates go through structured GitHub Issue forms (blank issu
 | **Nominate a Qualifying Maker** | Builders with real-revenue products & first-hand public retrospectives | [Open Maker Nomination](https://github.com/makergain-labs/makergain/issues/new?template=2-submit-maker.yml) |
 | **Data Correction / Founder Update** | Founders or readers reporting updated MRR, pricing, acquisition, or shutdowns | [Open Correction Form](https://github.com/makergain-labs/makergain/issues/new?template=3-correction.yml) |
 | **Pre-Revenue Startup / Sponsor** | Early-stage startups & developer tools seeking paid placements | [View Sponsorship Options](./SPONSOR.md) |
+
+---
+
+## Top Disclosed AI Revenue Directory (Auto-Synced)
+
+<!-- DIRECTORY_START -->
+> Snapshot: `2026-12-02` · **188** published AI cases · **60** independent makers. Showing top disclosed-revenue highlights below; read full multi-language breakdowns, audio, and primary sources on [makergain.com](https://makergain.com/en/).
+
+| # | Product | Industry | Disclosed Revenue | Evidence | Breakdown |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Magnific** | Image & Design, Video & Audio | $230,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/magnific-profile/) |
+| 2 | **Gamma** | Image & Design | > $100,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/gamma-profile/) |
+| 3 | **GC AI** | Industry-specific | > $40,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/gc-ai-profile/) |
+| 4 | **Fathom** | Productivity, Marketing & Sales | $30,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/fathom-profile/) |
+| 5 | **Cal AI** | Life & Fun | > $40,000,000 · Cumulative revenue | Founder-claimed | [Read case](https://makergain.com/en/reports/cal-ai-profile/) |
+| 6 | **ParakeetAI** | Productivity | > $1,000,000 · Monthly revenue | Founder-claimed | [Read case](https://makergain.com/en/reports/parakeetai-profile/) |
+| 7 | **Chatbase** | Customer Support, Marketing & Sales | $10,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/chatbase-profile/) |
+| 8 | **OpusClip** | Video & Audio, Writing & Content | ≈ $10,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/opusclip-profile/) |
+| 9 | **Submagic** | Video & Audio, Writing & Content | $8,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/submagic-profile/) |
+| 10 | **Wave AI Note Taker** | Productivity | $6,000,000–7,000,000 · ARR | Record-backed | [Read case](https://makergain.com/en/reports/wave-ai-note-taker-profile/) |
+| 11 | **Postiz** | Writing & Content, Image & Design | $499,998.67 · MRR | Record-backed | [Read case](https://makergain.com/en/reports/postiz-profile/) |
+| 12 | **HeadshotPro** | Image & Design | > $10,000,000 · Cumulative revenue | Founder-claimed | [Read case](https://makergain.com/en/reports/headshotpro-profile/) |
+| 13 | **Rezi** | Productivity | $238,655.92 · MRR | Record-backed | [Read case](https://makergain.com/en/reports/rezi-profile/) |
+| 14 | **Cometly** | Marketing & Sales | $195,775.08 · MRR | Record-backed | [Read case](https://makergain.com/en/reports/cometly-profile/) |
+| 15 | **AEO Engine** | Marketing & Sales, Writing & Content | $190,113.45 · MRR | Record-backed | [Read case](https://makergain.com/en/reports/aeo-engine-profile/) |
+| 16 | **AiSDR** | Marketing & Sales | $171,979 · MRR | Record-backed | [Read case](https://makergain.com/en/reports/aisdr-profile/) |
+| 17 | **TypingMind** | Productivity | $130,000–160,000 · Monthly revenue | Founder-claimed | [Read case](https://makergain.com/en/reports/typingmind-profile/) |
+| 18 | **Gojiberry AI** | Marketing & Sales | ≈ $112,000 · MRR | Founder-claimed | [Read case](https://makergain.com/en/reports/gojiberry-ai-profile/) |
+| 19 | **Photo AI** | Image & Design, Video & Audio | $105,000 · Monthly revenue | Founder-claimed | [Read case](https://makergain.com/en/reports/photo-ai-profile/) |
+| 20 | **Every** | Productivity | ≈ $1,200,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/every-to-profile/) |
+| 21 | **Assured Health** | Industry-specific | ≈ $1,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/assured-profile/) |
+| 22 | **Cotera** | Dev & Data, Productivity | ≈ $1,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/cotera-profile/) |
+| 23 | **DocsBot** | Customer Support, Marketing & Sales | > $1,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/docsbot-profile/) |
+| 24 | **Okara** | Marketing & Sales | > $1,000,000 · ARR | Record-backed | [Read case](https://makergain.com/en/reports/okara-profile/) |
+| 25 | **Pexo** | Video & Audio | > $1,000,000 · ARR | Founder-claimed | [Read case](https://makergain.com/en/reports/pexo-profile/) |
+
+👉 [View Full MRR Rankings](https://makergain.com/en/rankings/) · [Browse All Makers](https://makergain.com/en/makers/) · [Full Summary Metadata JSON](./data/directory.json)
+<!-- DIRECTORY_END -->
 
 ---
 

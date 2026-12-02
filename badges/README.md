@@ -6,7 +6,7 @@ If your product (`Gain`) or builder profile (`Maker`) has been featured on **[Ma
 
 ---
 
-## Light Theme
+## Standard Badge (Light)
 
 ![Featured on MakerGain](./featured-light.svg)
 
@@ -18,13 +18,13 @@ If your product (`Gain`) or builder profile (`Maker`) has been featured on **[Ma
 ### HTML
 ```html
 <a href="https://makergain.com/en/reports/<slug>/" target="_blank" rel="noopener">
-  <img src="https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-light.svg" alt="Featured on MakerGain" width="210" height="44" />
+  <img src="https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-light.svg" alt="Featured on MakerGain" width="240" height="52" />
 </a>
 ```
 
 ---
 
-## Dark Theme
+## Standard Badge (Dark)
 
 ![Featured on MakerGain Dark](./featured-dark.svg)
 
@@ -36,6 +36,22 @@ If your product (`Gain`) or builder profile (`Maker`) has been featured on **[Ma
 ### HTML
 ```html
 <a href="https://makergain.com/en/reports/<slug>/" target="_blank" rel="noopener">
-  <img src="https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-dark.svg" alt="Featured on MakerGain" width="210" height="44" />
+  <img src="https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-dark.svg" alt="Featured on MakerGain" width="240" height="52" />
 </a>
+```
+
+---
+
+## Compact Pill (Light & Dark)
+
+![Featured on MakerGain Pill](./featured-pill-light.svg) ![Featured on MakerGain Pill Dark](./featured-pill-dark.svg)
+
+### Markdown (Light)
+```markdown
+[![Featured on MakerGain](https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-pill-light.svg)](https://makergain.com/en/reports/<slug>/)
+```
+
+### Markdown (Dark)
+```markdown
+[![Featured on MakerGain](https://raw.githubusercontent.com/makergain-labs/makergain/main/badges/featured-pill-dark.svg)](https://makergain.com/en/reports/<slug>/)
 ```

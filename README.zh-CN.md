@@ -1,3 +1,9 @@
+<p align="left">
+  <a href="https://makergain.com/zh/">
+    <img src="./assets/logo.png" alt="MakerGain Logo" width="48" height="48" />
+  </a>
+</p>
+
 # MakerGain — 真实收入 AI 独立产品案例库与社区入口
 
 > **只看真实收入，只采一手出处，拒绝注水与空谈。**
@@ -31,6 +37,44 @@ MakerGain 严格隔离**免费编辑收录**与**付费商业赞助**：
 | **推荐/自荐符合要求的开发者** | 有真实创收产品与本人一手经营复盘的独立开发者 | [推荐开发者](https://github.com/makergain-labs/makergain/issues/new?template=2-submit-maker.yml) |
 | **数据勘误 / 创始人更新** | 创始人或读者提交最新收入、定价、收购或停运变更 | [提交勘误更新](https://github.com/makergain-labs/makergain/issues/new?template=3-correction.yml) |
 | **早期创业项目 / 商业赞助** | 尚无公开收入的新品或面向开发者的工具/服务商 | [查看 Sponsor 赞助方案](./SPONSOR.md) |
+
+---
+
+## 真实收入 AI 产品精选索引（自动同步）
+
+<!-- DIRECTORY_START -->
+> 快照日期：`2026-12-02` · 已收录 **188** 个 AI 案例、**60** 位独立开发者。以下仅展示部分已披露实际收入的代表案例，完整多语拆解、音频与七维分析请访问 [makergain.com/zh/](https://makergain.com/zh/)。
+
+| # | 产品 | 行业 | 披露收入（原口径） | 证据等级 | 深度拆解 |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Magnific** | 图片设计, 音视频 | $230,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/magnific-profile/) |
+| 2 | **Gamma** | 图片设计 | > $100,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/gamma-profile/) |
+| 3 | **GC AI** | 垂直行业 | > US$40,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/gc-ai-profile/) |
+| 4 | **Fathom** | 效率办公, 营销获客 | $30,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/fathom-profile/) |
+| 5 | **Cal AI** | 生活娱乐 | > US$40,000,000 · 累计收入 | 当事人自述 | [查看案例](https://makergain.com/zh/reports/cal-ai-profile/) |
+| 6 | **ParakeetAI** | 效率办公 | > $1,000,000 · 月收入 | 当事人自述 | [查看案例](https://makergain.com/zh/reports/parakeetai-profile/) |
+| 7 | **Chatbase** | 客服问答, 营销获客 | $10,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/chatbase-profile/) |
+| 8 | **OpusClip** | 音视频, 写作内容 | ≈ US$10,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/opusclip-profile/) |
+| 9 | **Submagic** | 音视频, 写作内容 | $8,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/submagic-profile/) |
+| 10 | **Wave AI Note Taker** | 效率办公 | US$6,000,000–7,000,000 · ARR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/wave-ai-note-taker-profile/) |
+| 11 | **Postiz** | 写作内容, 图片设计 | US$499,998.67 · MRR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/postiz-profile/) |
+| 12 | **HeadshotPro** | 图片设计 | > $10,000,000 · 累计收入 | 当事人自述 | [查看案例](https://makergain.com/zh/reports/headshotpro-profile/) |
+| 13 | **Rezi** | 效率办公 | US$238,655.92 · MRR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/rezi-profile/) |
+| 14 | **Cometly** | 营销获客 | US$195,775.08 · MRR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/cometly-profile/) |
+| 15 | **AEO Engine** | 营销获客, 写作内容 | US$190,113.45 · MRR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/aeo-engine-profile/) |
+| 16 | **AiSDR** | 营销获客 | US$171,979 · MRR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/aisdr-profile/) |
+| 17 | **TypingMind** | 效率办公 | $130,000–160,000 · 月收入 | 当事人自述 | [查看案例](https://makergain.com/zh/reports/typingmind-profile/) |
+| 18 | **Gojiberry AI** | 营销获客 | ≈ US$112,000 · MRR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/gojiberry-ai-profile/) |
+| 19 | **Photo AI** | 图片设计, 音视频 | $105,000 · 月收入 | 当事人自述 | [查看案例](https://makergain.com/zh/reports/photo-ai-profile/) |
+| 20 | **Every** | 效率办公 | ≈ US$1,200,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/every-to-profile/) |
+| 21 | **Assured Health** | 垂直行业 | ≈ US$1,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/assured-profile/) |
+| 22 | **Cotera** | 编程开发, 效率办公 | ≈ US$1,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/cotera-profile/) |
+| 23 | **DocsBot** | 客服问答, 营销获客 | > $1,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/docsbot-profile/) |
+| 24 | **Okara** | 营销获客 | > $1,000,000 · ARR | 记录支撑 | [查看案例](https://makergain.com/zh/reports/okara-profile/) |
+| 25 | **Pexo** | 音视频 | > US$1,000,000 · ARR | 当事人自述 | [查看案例](https://makergain.com/zh/reports/pexo-profile/) |
+
+👉 [查看完整 MRR 榜单](https://makergain.com/zh/rankings/) · [浏览全部独立开发者](https://makergain.com/zh/makers/) · [完整精简元数据 JSON](./data/directory.json)
+<!-- DIRECTORY_END -->
 
 ---
 
