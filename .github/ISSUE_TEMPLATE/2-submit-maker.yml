@@ -1,0 +1,62 @@
+name: "Nominate a Qualifying Independent Maker (推荐/自荐符合要求的开发者)"
+description: "Free editorial nomination for independent AI builders with real-revenue shipped products and first-hand public operating retrospectives."
+title: "[Maker] "
+labels: ["submission", "maker"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ⚠️ Qualifying Maker Requirements
+        MakerGain `/makers` profiles require **both**:
+        1. **Real commercial revenue** from shipped product(s): MRR or trailing 30d ≥ $500, cumulative ≥ $5,000, or ≥ 50 paying customers (transparent loss/shutdown retrospectives with real numbers are also accepted).
+        2. **First-hand public material**: Substantial public essays, interviews, podcasts, or operating retrospectives by the maker themselves.
+
+        *Purely free hobby/open-source projects without monetization, course sellers without real products, or pre-revenue launches are not eligible (see [SPONSOR.md](https://github.com/makergain-labs/makergain/blob/main/SPONSOR.md)).*
+
+  - type: input
+    id: maker_name
+    attributes:
+      label: Maker Name & Handle (开发者姓名与常用 Handle)
+      placeholder: "e.g., Jane Doe (@janedoe)"
+    validations:
+      required: true
+
+  - type: input
+    id: maker_profile
+    attributes:
+      label: Primary Public Profile URL (个人官网 / X / GitHub 主页)
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: shipped_products
+    attributes:
+      label: Revenue-Generating Products (代表创收产品及对应营收)
+      description: "List shipped product URL(s) and latest public revenue figure(s)."
+      placeholder: |
+        - Product A (https://...) — $3,200 MRR
+        - Product B (https://...) — $18,000 cumulative
+    validations:
+      required: true
+
+  - type: textarea
+    id: firsthand_sources
+    attributes:
+      label: First-Hand Public Sources & Revenue Proof URLs (本人一手复盘/访谈与收入出处 — 必填)
+      description: "Links to the maker's own blog posts, X threads, interviews, podcasts, or public revenue disclosures."
+      placeholder: |
+        - https://...
+        - https://...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Eligibility Confirmation (资格确认)
+      options:
+        - label: "I confirm this maker has real, verifiable commercial revenue (not purely free demos or unverified claims)."
+          required: true
+        - label: "I confirm first-hand public operating stories or interviews by this maker are linked above."
+          required: true

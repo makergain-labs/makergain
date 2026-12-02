@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🚀 Pre-Revenue Startup / Sponsorship Inquiry (早期创业与商业赞助)"
+    url: https://github.com/makergain-labs/makergain/blob/main/SPONSOR.md
+    about: "Pre-revenue or early-stage startups cannot enter the free editorial archive. View paid Sponsor placements (website & weekly Gazette)."
+  - name: "🌐 Browse MakerGain (访问官网)"
+    url: https://makergain.com/en/
+    about: "Explore 140+ sourced AI product cases, MRR rankings, independent maker profiles, and daily AI business signals."
+  - name: "🔌 MakerGain MCP Server & CLI"
+    url: https://github.com/makergain-labs/makergain-mcp
+    about: "Query MakerGain directly inside Claude Code, Cursor, Codex, or Antigravity."

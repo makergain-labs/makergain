@@ -1,0 +1,86 @@
+name: "Submit a Revenue-Generating AI Product (提交有实际收入的产品)"
+description: "Free editorial submission for AI products with verifiable, public real revenue (MRR ≥ $2,000, ARR ≥ $24,000, cumulative ≥ $10,000, or ≥ 20 paying customers)."
+title: "[Product] "
+labels: ["submission", "product"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ⚠️ Real Revenue Proof Is Mandatory
+        Free editorial inclusion on MakerGain is strictly for AI products with **verifiable, public real revenue** (MRR ≥ $2,000, ARR ≥ $24,000, cumulative revenue ≥ $10,000, contract ≥ $20,000, or ≥ 20 paying customers).
+
+        - **Pre-revenue / early-stage startups** (waitlists, funding rounds, "first customer" posts, or below threshold) will be closed as out-of-scope.
+        - Looking for launch or brand exposure? Please use our **[Sponsor channel](https://github.com/makergain-labs/makergain/blob/main/SPONSOR.md)** instead.
+
+  - type: input
+    id: product_name
+    attributes:
+      label: Product Name (产品名称)
+      placeholder: "e.g., AudioPen"
+    validations:
+      required: true
+
+  - type: input
+    id: product_url
+    attributes:
+      label: Official Product URL (官网链接)
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ai_role
+    attributes:
+      label: Role of AI (AI 在产品中的角色)
+      options:
+        - "AI-core product (AI directly powers the paid feature)"
+        - "Built with AI (non-AI product built with verifiable AI workflows)"
+        - "Tool for AI builders (devtool, infra, evals, or billing for AI teams)"
+    validations:
+      required: true
+
+  - type: input
+    id: revenue_figure
+    attributes:
+      label: Latest Public Revenue & Date (最新公开收入、币种与披露年月)
+      description: "Preserve original currency and metric (MRR / ARR / cumulative / contract / paying customers)."
+      placeholder: "e.g., $15,000 MRR (2026-10)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: revenue_proof
+    attributes:
+      label: Primary Public Revenue Proof URLs (一手公开收入出处链接 — 必填)
+      description: "Provide direct public links (verified revenue dashboard, TrustMRR, founder X post, blog post, podcast, or official press release). Private screenshots without public provenance are not accepted."
+      placeholder: |
+        - https://...
+        - https://...
+    validations:
+      required: true
+
+  - type: input
+    id: founder_handle
+    attributes:
+      label: Founder Name & Public Profile (创始人姓名与公开主页/X 账号)
+      placeholder: "e.g., Name (@handle) — https://x.com/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Pricing, Acquisition & Business Notes (定价、获客与经营亮点，选填)
+      placeholder: "Key pricing model, main acquisition channel, or notable operating choices..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Eligibility Confirmation (资格确认)
+      options:
+        - label: "I confirm this product has verifiable public real revenue meeting MakerGain's Inclusion Criteria (not a waitlist, funding announcement, or projection)."
+          required: true
+        - label: "I understand that editorial inclusion is free and independent, and pre-revenue / promotional requests belong in SPONSOR.md."
+          required: true

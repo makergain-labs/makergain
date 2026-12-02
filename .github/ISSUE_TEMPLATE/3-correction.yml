@@ -1,0 +1,55 @@
+name: "Data Correction / Founder Update (数据勘误与创始人更新)"
+description: "Report an updated revenue figure, pricing change, acquisition, shutdown, or factual correction for an existing MakerGain page."
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Founders and readers are always welcome to keep MakerGain accurate. Please link the existing MakerGain page and provide a primary public source for the update.
+
+  - type: input
+    id: makergain_url
+    attributes:
+      label: MakerGain Page URL (对应的 MakerGain 页面链接)
+      placeholder: "https://makergain.com/en/reports/..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: update_type
+    attributes:
+      label: Type of Update (变更类型)
+      options:
+        - "Updated revenue / MRR / ARR (收入更新)"
+        - "Pricing or business model change (定价或商业模式变更)"
+        - "Operating status change — acquired / pivoted / shut down (收购、转型或停运)"
+        - "Factual error or attribution fix (事实或出处勘误)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What Changed? (具体更新或勘误内容)
+      placeholder: "Describe the current text on MakerGain and what it should be updated to (include original currency and date if financial)."
+    validations:
+      required: true
+
+  - type: textarea
+    id: source_urls
+    attributes:
+      label: Primary Public Source URL(s) (一手公开出处链接 — 必填)
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: reporter_role
+    attributes:
+      label: Your Relationship to the Product (您的身份)
+      options:
+        - "Founder / Official Team Member (创始人或官方团队)"
+        - "Community Reader (社区读者)"
+    validations:
+      required: true
