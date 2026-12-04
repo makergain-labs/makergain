@@ -1,0 +1,25 @@
+rank,case_key,name,prior_mrr_usd,prior_as_of,latest_mrr_usd,latest_as_of,delta_usd,delta_pct,rev_30d_usd,trustmrr_url,makergain_en_url
+1,boothie,"Boothie",52663.26,2026-11-09,69417,2026-12-03,16753.74,31.81,58945,https://trustmrr.com/startup/boothie,https://makergain.com/en/cases/boothie/
+2,kolbo-ai,"Kolbo.AI",44832.64,2026-11-10,53570,2026-12-03,8737.36,19.49,137557,https://trustmrr.com/startup/kolbo-ai,https://makergain.com/en/cases/kolbo-ai/
+3,czat-ai,"Czat.ai",8805.36,2026-11-10,9728,2026-12-03,922.64,10.48,10638,https://trustmrr.com/startup/czat-ai,https://makergain.com/en/cases/czat-ai/
+4,embraces-ai,"Embraces.AI",10018,2026-11-10,10939,2026-12-03,921,9.19,21978,https://trustmrr.com/startup/embraces-ai,https://makergain.com/en/cases/embraces-ai/
+5,vidai,"Vid.AI",51516.75,2026-11-10,56210,2026-12-03,4693.25,9.11,45506,https://trustmrr.com/startup/vidai-llc,https://makergain.com/en/cases/vidai/
+6,captureflow,"CaptureFlow",4617,2026-11-10,4917,2026-12-03,300,6.5,6197,https://trustmrr.com/startup/captureflow,https://makergain.com/en/cases/captureflow/
+7,chatwith,"Chatwith",3635.48,2026-11-10,3838,2026-12-03,202.52,5.57,3447,https://trustmrr.com/startup/chatwith,https://makergain.com/en/cases/chatwith/
+8,voicy,"Voicy",12459.6,2026-11-09,12701,2026-12-03,241.4,1.94,22912,https://trustmrr.com/startup/voicy,https://makergain.com/en/cases/voicy/
+9,aeo-engine,"AEO Engine",190113.45,2026-11-09,193710,2026-12-03,3596.55,1.89,195188,https://trustmrr.com/startup/aeo-engine,https://makergain.com/en/cases/aeo-engine/
+10,promptwise,"Promptwise",67424.5,2026-11-09,68360,2026-12-03,935.5,1.39,124676,https://trustmrr.com/startup/promptwise,https://makergain.com/en/cases/promptwise/
+11,ai2sql,"AI2sql",2454.67,2026-11-10,2462,2026-12-03,7.33,0.3,2524,https://trustmrr.com/startup/cross-regions-technology,https://makergain.com/en/cases/ai2sql/
+12,notis-ai,"Notis",13325.67,2026-11-10,13207,2026-12-03,-118.67,-0.89,9292,https://trustmrr.com/startup/notis-ai,https://makergain.com/en/cases/notis-ai/
+13,chat-data,"Chat Data",17576.84,2026-11-10,17269,2026-12-03,-307.84,-1.75,26628,https://trustmrr.com/startup/chat-data-llc,https://makergain.com/en/cases/chat-data/
+14,taja-ai,"Taja AI",13410.37,2026-11-10,13094,2026-12-03,-316.37,-2.36,10937,https://trustmrr.com/startup/taja-ai,https://makergain.com/en/cases/taja-ai/
+15,followr,"Followr",5090.92,2026-11-10,4961,2026-12-03,-129.92,-2.55,9158,https://trustmrr.com/startup/followr,https://makergain.com/en/cases/followr/
+16,cometly,"Cometly",195775.08,2026-11-09,189758,2026-12-03,-6017.08,-3.07,219546,https://trustmrr.com/startup/cometly,https://makergain.com/en/cases/cometly/
+17,speel,"Speel",64933.54,2026-11-09,61834,2026-12-03,-3099.54,-4.77,11268,https://trustmrr.com/startup/speel-co,https://makergain.com/en/cases/speel/
+18,linkpost,"LinkPost",4816.44,2026-11-09,4451,2026-12-03,-365.44,-7.59,4787,https://trustmrr.com/startup/linkpost,https://makergain.com/en/cases/linkpost/
+19,autosubtitles,"AutoSubtitles",3283.83,2026-11-10,2984,2026-12-03,-299.83,-9.13,2813,https://trustmrr.com/startup/autosubtitles,https://makergain.com/en/cases/autosubtitles/
+20,seobot,"SEOBOT",32167,2026-11-10,28232,2026-12-03,-3935,-12.23,28802,https://trustmrr.com/startup/seobot,https://makergain.com/en/cases/seobot/
+21,laper,"Laper",52537,2026-11-09,46011,2026-12-03,-6526,-12.42,49842,https://trustmrr.com/startup/laper,https://makergain.com/en/cases/laper/
+22,chatdash,"ChatDash",18350.38,2026-11-10,15920,2026-12-03,-2430.38,-13.24,18085,https://trustmrr.com/startup/chatdash-llc,https://makergain.com/en/cases/chatdash/
+23,white-glove-content,"White Glove Content",61394.34,2026-11-09,50747,2026-12-03,-10647.34,-17.34,51330,https://trustmrr.com/startup/white-glove-content,https://makergain.com/en/cases/white-glove-content/
+24,photo-ai-studio,"PHOTO AI STUDIO",3780.19,2026-11-10,2836,2026-12-03,-944.19,-24.98,4422,https://trustmrr.com/startup/photo-ai-studio,https://makergain.com/en/cases/photo-ai-studio/
